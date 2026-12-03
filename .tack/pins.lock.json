@@ -2,7 +2,6 @@
   "$declared": {
     "configuration": "git+file:///home/ivand/src/hosts.nix/configuration.nix",
     "iso": "git+file:///home/ivand/src/hosts.nix/iso.nix",
-    "nixpkgs": "git+file:///home/ivand/src/hosts.nix/nixpkgs",
     "nova": "git+file:///home/ivand/src/hosts.nix/nova.nix",
     "treefmt": "github:numtide/treefmt-nix",
     "vps": "git+file:///home/ivand/src/hosts.nix/vps.nix"
@@ -19,41 +18,33 @@
     "type": "git",
     "url": "file:///home/ivand/src/hosts.nix/iso.nix",
     "ref": "HEAD",
-    "rev": "3e7745f3e3321a7eb5b0f7c51e36f51be9789da0",
-    "narHash": "sha256-vtaNDRvA3hhXwvIu1KlXv7yqE6N4pJQ7Kw0gwVb1LAk=",
-    "lastModified": 1793971541
-  },
-  "nixpkgs": {
-    "type": "git",
-    "url": "file:///home/ivand/src/hosts.nix/nixpkgs",
-    "ref": "HEAD",
-    "rev": "42ba49668c27bbce048deff9ecade45bc4b79202",
-    "narHash": "sha256-2fLWP22gcBU26Kb8kBL5A88hI2FxQzPFPteqlSZsRDM=",
-    "lastModified": 1796215456
+    "rev": "f3bd48be35a55a95159f024e48c3cf2f12a6436f",
+    "narHash": "sha256-MPtK84u3xiASq8ZJV0SpY461isGkwVViRoX41iJPhDQ=",
+    "lastModified": 1796314595
   },
   "nova": {
     "type": "git",
     "url": "file:///home/ivand/src/hosts.nix/nova.nix",
     "ref": "HEAD",
-    "rev": "6cf023c0759c70305150a633721bd31d8bc98a09",
-    "narHash": "sha256-Nt/OCJT/DGLuL4KevZ44tT0Kq+1xOmAdzn1y0rXXI2s=",
-    "lastModified": 1796313423
+    "rev": "231b03b938874d878e453aa1c6559bbda3600b9f",
+    "narHash": "sha256-jhohy+Px6q561zdhxYor+W19Uin6j9ZmGnHNgde+UW4=",
+    "lastModified": 1796834217
   },
   "treefmt": {
     "type": "github",
     "owner": "numtide",
     "repo": "treefmt-nix",
-    "rev": "6a8b297e5511e51b6da5b6c72de8ff85aba1dcaf",
-    "narHash": "sha256-E2C564piKu5af5zZVZh2xQjz/eH45Dj8o8xRGfzT5L0=",
-    "lastModified": 1796276933,
+    "rev": "a6b1779a5e91ce6f4533c1dba3317c5f2d71510a",
+    "narHash": "sha256-2Q/NnIZQfZPvRPTXRUA0+3CCPJ8MvgqtYmSM3Q+wz0s=",
+    "lastModified": 1796678579,
     "public": true
   },
   "vps": {
     "type": "git",
     "url": "file:///home/ivand/src/hosts.nix/vps.nix",
     "ref": "HEAD",
-    "rev": "62b620d005a7c6a9d0650be4bc306d7fe10a3644",
-    "narHash": "sha256-+K0sjKgMBwyKB543me5sdHVTEYRRXhIqH+O1gW2O5WQ=",
-    "lastModified": 1796287790
+    "rev": "f6a39c91cc685b6f1e11bb29008fbbdde7db9d77",
+    "narHash": "sha256-ntP3EgMiPWjiVt4CSJCWxZk2UZpHhgy4hwPqfAdjkrQ=",
+    "lastModified": 1796835153
   }
 }

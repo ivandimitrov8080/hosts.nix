@@ -11,7 +11,6 @@
 # all_follow maps input names at every depth to the top-level pin they follow
 # opt out per-input with exclude_follow, scope with flake: or tack:
 [all_follow]
-nixpkgs = "nixpkgs"
 configuration = "configuration"
 # nixpkgs = ["nixpkgs-stable", "nixpkgs-unstable"]
 
@@ -63,9 +62,6 @@ url = "git+file:///home/ivand/src/hosts.nix/configuration.nix"
 
 [inputs.iso]
 url = "git+file:///home/ivand/src/hosts.nix/iso.nix"
-
-[inputs.nixpkgs]
-url = "git+file:///home/ivand/src/hosts.nix/nixpkgs"
 
 [inputs.nova]
 url = "git+file:///home/ivand/src/hosts.nix/nova.nix"
