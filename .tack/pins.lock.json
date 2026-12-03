@@ -1,0 +1,59 @@
+{
+  "$declared": {
+    "configuration": "git+file:///home/ivand/src/hosts.nix/configuration.nix",
+    "iso": "git+file:///home/ivand/src/hosts.nix/iso.nix",
+    "nixpkgs": "git+file:///home/ivand/src/hosts.nix/nixpkgs",
+    "nova": "git+file:///home/ivand/src/hosts.nix/nova.nix",
+    "treefmt": "github:numtide/treefmt-nix",
+    "vps": "git+file:///home/ivand/src/hosts.nix/vps.nix"
+  },
+  "configuration": {
+    "type": "git",
+    "url": "file:///home/ivand/src/hosts.nix/configuration.nix",
+    "ref": "HEAD",
+    "rev": "12b9c8a1ad61d2051fba76db3c6fa6d42b9a0f8d",
+    "narHash": "sha256-LXwodhCB++zdtYC8OxOWBqG+SBg0KDoSOfTMpBVkkNo=",
+    "lastModified": 1795987722
+  },
+  "iso": {
+    "type": "git",
+    "url": "file:///home/ivand/src/hosts.nix/iso.nix",
+    "ref": "HEAD",
+    "rev": "3e7745f3e3321a7eb5b0f7c51e36f51be9789da0",
+    "narHash": "sha256-vtaNDRvA3hhXwvIu1KlXv7yqE6N4pJQ7Kw0gwVb1LAk=",
+    "lastModified": 1793971541
+  },
+  "nixpkgs": {
+    "type": "git",
+    "url": "file:///home/ivand/src/hosts.nix/nixpkgs",
+    "ref": "HEAD",
+    "rev": "42ba49668c27bbce048deff9ecade45bc4b79202",
+    "narHash": "sha256-2fLWP22gcBU26Kb8kBL5A88hI2FxQzPFPteqlSZsRDM=",
+    "lastModified": 1796215456
+  },
+  "nova": {
+    "type": "git",
+    "url": "file:///home/ivand/src/hosts.nix/nova.nix",
+    "ref": "HEAD",
+    "rev": "6cf023c0759c70305150a633721bd31d8bc98a09",
+    "narHash": "sha256-Nt/OCJT/DGLuL4KevZ44tT0Kq+1xOmAdzn1y0rXXI2s=",
+    "lastModified": 1796313423
+  },
+  "treefmt": {
+    "type": "github",
+    "owner": "numtide",
+    "repo": "treefmt-nix",
+    "rev": "6a8b297e5511e51b6da5b6c72de8ff85aba1dcaf",
+    "narHash": "sha256-E2C564piKu5af5zZVZh2xQjz/eH45Dj8o8xRGfzT5L0=",
+    "lastModified": 1796276933,
+    "public": true
+  },
+  "vps": {
+    "type": "git",
+    "url": "file:///home/ivand/src/hosts.nix/vps.nix",
+    "ref": "HEAD",
+    "rev": "62b620d005a7c6a9d0650be4bc306d7fe10a3644",
+    "narHash": "sha256-+K0sjKgMBwyKB543me5sdHVTEYRRXhIqH+O1gW2O5WQ=",
+    "lastModified": 1796287790
+  }
+}
