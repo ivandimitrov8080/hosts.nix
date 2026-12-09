@@ -26,9 +26,9 @@
     "type": "git",
     "url": "file:///home/ivand/src/hosts.nix/nova.nix",
     "ref": "HEAD",
-    "rev": "8a16615ef09928875e1a56a942a26380d2dfa5b5",
-    "narHash": "sha256-Z4155Ol83fiyXPdGAxy5tDm9px7+flKTSh1jjZs6TDM=",
-    "lastModified": 1796838594
+    "rev": "ed9c0e58b4675bbd1b262ce51d25fd068918eb5a",
+    "narHash": "sha256-oZmz82Cro2BaGNECsWy1U8WKX0R+C6Tjtnye1b7W12c=",
+    "lastModified": 1796845843
   },
   "treefmt": {
     "type": "github",
