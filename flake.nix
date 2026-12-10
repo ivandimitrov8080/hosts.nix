@@ -6,8 +6,10 @@
     }:
     let
       inputs = import ./.tack { };
+      pkgs = inputs.nova.outputs.pkgs;
     in
     {
+      inherit inputs pkgs;
       nixosConfigurations = {
         iso = inputs.iso.nixosConfigurations.default;
         vps = inputs.vps.nixosConfigurations.default;
