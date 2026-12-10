@@ -10,9 +10,9 @@
     "type": "git",
     "url": "file:///home/ivand/src/hosts.nix/configuration.nix",
     "ref": "HEAD",
-    "rev": "e1b6077ba49306c0f00c8d873940602da2a6f5af",
-    "narHash": "sha256-vkhPDGRw3seDQK5oNFDEmpvtbLLZtzK8OUKX4ig7s5U=",
-    "lastModified": 1796902944
+    "rev": "02145413b7ca0edb60ccb194973d32df214d2a0d",
+    "narHash": "sha256-papSIifEzKdHVZvELUf7oriujv5zD+hWUMXzgiUOAeM=",
+    "lastModified": 1796906164
   },
   "iso": {
     "type": "git",
