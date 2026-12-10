@@ -10,9 +10,9 @@
     "type": "git",
     "url": "file:///home/ivand/src/hosts.nix/configuration.nix",
     "ref": "HEAD",
-    "rev": "190c20fc6e41b6a3228b4996411aed04e3adfaf7",
-    "narHash": "sha256-NNdpX7Urmvqb0s4u3IRWYAUG8qSDw60FjFCqqff8IN8=",
-    "lastModified": 1796888500
+    "rev": "6823f5140191396851067dd7a3db63fa59365b7a",
+    "narHash": "sha256-ykyS2rXsAChg1hJS0gGB7noT3oBxvIYj+VOdGKU9kmU=",
+    "lastModified": 1796890268
   },
   "iso": {
     "type": "git",
@@ -26,9 +26,9 @@
     "type": "git",
     "url": "file:///home/ivand/src/hosts.nix/nova.nix",
     "ref": "HEAD",
-    "rev": "300db45305695209ff91b2851a751f8f4a6830ef",
-    "narHash": "sha256-jVbUN8keBXTcdqt/aEBWmg/IeNi5oK+an2dfbeahzYk=",
-    "lastModified": 1796888649
+    "rev": "a8115f085c75aba9c4add404d4c73a2b6a1c7af4",
+    "narHash": "sha256-KunbeZztmA8CWfQWPcbAInHJjsnVBlY2xJWct1EDb5U=",
+    "lastModified": 1796888811
   },
   "treefmt": {
     "type": "github",

@@ -68,6 +68,7 @@ url = "git+file:///home/ivand/src/hosts.nix/nova.nix"
 
 [inputs.treefmt]
 url = "github:numtide/treefmt-nix"
+frozen = "a6b1779a5e91ce6f4533c1dba3317c5f2d71510a"
 
 [inputs.vps]
 url = "git+file:///home/ivand/src/hosts.nix/vps.nix"
