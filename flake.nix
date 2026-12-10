@@ -18,6 +18,8 @@
         vps = inputs.vps.checks.x86_64-linux.default;
       };
 
+      packages = inputs.nova.outputs.packages;
+
       formatter = import ./formatter.nix { inherit inputs; };
     };
 }
